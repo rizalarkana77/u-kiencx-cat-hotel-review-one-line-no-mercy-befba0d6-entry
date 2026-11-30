@@ -4,6 +4,6 @@
 
 # Cat Hotel Review: One Line, No Mercy
 
-> 5 stars: salmon served on demand, housekeeping silently cleans my bathroom daily, the bed is warm and occasionally breathes, and the door staff has stopped asking questions.
+> 5 stars: salmon on demand, my bathroom cleaned daily in silence, the bed is warm and occasionally breathes, and the doorman has stopped asking questions.
 
 A make.fun entry for the "Cat Hotel Review: One Line, No Mercy" bounty. `main.py` writes one single-line review — a cat rating its human like a hotel guest rates food, bed, staff, and service — to `entry.txt`.
